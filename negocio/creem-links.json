@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "AI pilot diagnostic",
+    "precio": 750,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_6B98Qr9cx5qgNqekUzqyDx"
+  },
+  {
+    "nombre": "AI maintenance · Basic",
+    "precio": 500,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_6OwErWfRjkVVfReNf0ODXd"
+  },
+  {
+    "nombre": "AI maintenance · Plus",
+    "precio": 1500,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_3abQqBfzpxhQeAvpQDfjgv"
+  }
+]

@@ -10,3 +10,16 @@
 | 2026-12-02 | Niveles de Upwork 750 / 3.000 / 6.000. **[inferencia]** | Diagnóstico + 1 o 2 fases; pendiente de aprobación. |
 | 2026-12-02 | Fuentes: Instrument Serif 400, Albert Sans 400/700, Sometype Mono 400 (OFL-1.1, Fontsource 5.3 vía jsDelivr). | Combinación no usada en otros proyectos; permiso de descargas abiertas (2026-12-02). |
 | 2026-12-02 | Los textos de los videos se parten a 36 caracteres. | A 46 px, las frases de más de ~40 caracteres se salían del cuadro (visto en el primer render). |
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| AI pilot diagnostic | US$750 | https://www.creem.io/payment/prod_6B98Qr9cx5qgNqekUzqyDx |
+| AI maintenance · Basic | US$500/mes | https://www.creem.io/payment/prod_6OwErWfRjkVVfReNf0ODXd |
+| AI maintenance · Plus | US$1,500/mes | https://www.creem.io/payment/prod_3abQqBfzpxhQeAvpQDfjgv |
+
