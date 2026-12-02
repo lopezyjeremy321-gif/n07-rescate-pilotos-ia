@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://n07-rescate-pilotos-ia.vercel.app/sitemap.xml

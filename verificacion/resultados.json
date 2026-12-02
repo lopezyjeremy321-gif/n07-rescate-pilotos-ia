@@ -1,0 +1,74 @@
+{
+ "fecha": "2026-12-02",
+ "diagnostico_caso": {
+  "respuestas": {
+   "evaluacion": 1,
+   "aprobacion": 0,
+   "trazas": 2,
+   "costos": 0,
+   "guardrails": 1,
+   "datos": 2,
+   "art50": 0,
+   "operacion": 1
+  },
+  "pagina": "Preparación: 29 de 100",
+  "python": {
+   "puntos": 29,
+   "huecos": [
+    "aprobacion",
+    "costos",
+    "art50",
+    "evaluacion",
+    "guardrails",
+    "operacion"
+   ],
+   "ruta": "amplio",
+   "rango_proyecto": [
+    3000,
+    9750
+   ]
+  }
+ },
+ "videos": {
+  "/videos/diagnostico.mp4": {
+   "duracion": 30,
+   "pistas": 2
+  },
+  "/videos/endurecimiento.mp4": {
+   "duracion": 30,
+   "pistas": 2
+  },
+  "/videos/mantenimiento.mp4": {
+   "duracion": 30,
+   "pistas": 2
+  }
+ },
+ "enlaces_a_casos": {
+  "https://pp03-auditoria-llm.vercel.app/es/": 200,
+  "https://pp08-kit-art50-chatbot.vercel.app/es/": 200,
+  "https://pp16-triaje-correo.vercel.app/es/": 200,
+  "https://pp03-auditoria-llm.vercel.app/": 200,
+  "https://pp08-kit-art50-chatbot.vercel.app/": 200,
+  "https://pp16-triaje-correo.vercel.app/": 200
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 4,
+ "errores_js": 0,
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 7,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "medidor_vacio_al_cargar": true,
+  "medidor_relleno_con_las_respuestas": true,
+  "diagnostico_igual_que_python": true,
+  "videos_cargan_30s_con_2_subtitulos": true,
+  "enlaces_a_casos_200": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}

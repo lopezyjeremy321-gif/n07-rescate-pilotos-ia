@@ -1,0 +1,78 @@
+{
+ "axe": {
+  "/ai-rescue/ light": [],
+  "/es/rescate-ia/ light": [],
+  "/ai-rescue/ dark": [],
+  "/es/rescate-ia/ dark": []
+ },
+ "movil_sin_scroll_horizontal /ai-rescue/": true,
+ "movil_sin_scroll_horizontal /es/rescate-ia/": true,
+ "medidor": {
+  "antes": [
+   "nivel-x",
+   "nivel-x",
+   "nivel-x",
+   "nivel-x",
+   "nivel-x",
+   "nivel-x",
+   "nivel-x",
+   "nivel-x"
+  ],
+  "despues": [
+   "nivel-1",
+   "nivel-0",
+   "nivel-2",
+   "nivel-0",
+   "nivel-1",
+   "nivel-2",
+   "nivel-0",
+   "nivel-1"
+  ],
+  "estado": "Su piloto: 29 de 100"
+ },
+ "diagnostico": {
+  "titulo": "Preparación: 29 de 100",
+  "huecos_mostrados": 4,
+  "texto": "Preparación: 29 de 100\n\nDiagnóstico de precio fijo (US$750) y después un proyecto de endurecimiento amplio. Proyecto típico para estos huecos: US$3.000–US$9.750.\n\nEmpiece por:\n\nAprobación humana: Poner un paso de aprobación delante de cada herramienta con efectos, con registro de quién aprobó qué.\nControl de costos: Medir tokens y costo por conversación, y aplicar topes por usuario y por día con alertas.\nAviso de IA (art. 50 del AI Act): Añadir el aviso de IA antes del primer mensaje y un registro auditable (kit abierto del art. 50).\nConjunto de evaluación: Crear un conjunto de 50–200 preguntas reales y pasarlo en cada cambio, con un umbral para aprobar."
+ },
+ "esperado": {
+  "puntos": 29,
+  "huecos": [
+   "aprobacion",
+   "costos",
+   "art50",
+   "evaluacion",
+   "guardrails",
+   "operacion"
+  ],
+  "ruta": "amplio",
+  "rango_proyecto": [
+   3000,
+   9750
+  ]
+ },
+ "videos": {
+  "/videos/diagnostico.mp4": {
+   "duracion": 30,
+   "pistas": 2
+  },
+  "/videos/endurecimiento.mp4": {
+   "duracion": 30,
+   "pistas": 2
+  },
+  "/videos/mantenimiento.mp4": {
+   "duracion": 30,
+   "pistas": 2
+  }
+ },
+ "enlaces": {
+  "https://pp03-auditoria-llm.vercel.app/es/": 200,
+  "https://pp08-kit-art50-chatbot.vercel.app/es/": 200,
+  "https://pp16-triaje-correo.vercel.app/es/": 200,
+  "https://pp03-auditoria-llm.vercel.app/": 200,
+  "https://pp08-kit-art50-chatbot.vercel.app/": 200,
+  "https://pp16-triaje-correo.vercel.app/": 200
+ },
+ "errores_js": [],
+ "axe_total": 0
+}
