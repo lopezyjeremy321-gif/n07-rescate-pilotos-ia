@@ -1,0 +1,18 @@
+{
+  "/ai-rescue/": {
+    "title": "AI pilot rescue: from demo to production, US$750 diagnostic",
+    "description": "AI pilot worked in the demo but not in production? Fixed-price US$750 diagnostic, then hardening: evaluation set, human approval, traces and cost caps."
+  },
+  "/es/rescate-ia/": {
+    "title": "Rescate de pilotos de IA: de la demo a producción",
+    "description": "¿Su piloto de IA funcionaba en la demo pero no en producción? Diagnóstico de US$750 a precio fijo y luego endurecimiento: evaluación, aprobación y costos."
+  },
+  "/": {
+    "title": "AI pilot rescue: from demo to production, US$750 diagnostic",
+    "description": "AI pilot worked in the demo but not in production? Fixed-price US$750 diagnostic, then hardening: evaluation set, human approval, traces and cost caps."
+  },
+  "/es/": {
+    "title": "Rescate de pilotos de IA: de la demo a producción",
+    "description": "¿Su piloto de IA funcionaba en la demo pero no en producción? Diagnóstico de US$750 a precio fijo y luego endurecimiento: evaluación, aprobación y costos."
+  }
+}
