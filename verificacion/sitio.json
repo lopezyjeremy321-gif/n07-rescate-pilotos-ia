@@ -2,11 +2,17 @@
  "axe": {
   "/ai-rescue/ light": [],
   "/es/rescate-ia/ light": [],
+  "/ai-maintenance/ light": [],
+  "/es/mantenimiento-ia/ light": [],
   "/ai-rescue/ dark": [],
-  "/es/rescate-ia/ dark": []
+  "/es/rescate-ia/ dark": [],
+  "/ai-maintenance/ dark": [],
+  "/es/mantenimiento-ia/ dark": []
  },
  "movil_sin_scroll_horizontal /ai-rescue/": true,
  "movil_sin_scroll_horizontal /es/rescate-ia/": true,
+ "movil_sin_scroll_horizontal /ai-maintenance/": true,
+ "movil_sin_scroll_horizontal /es/mantenimiento-ia/": true,
  "medidor": {
   "antes": [
    "nivel-x",
@@ -73,6 +79,8 @@
   "https://pp08-kit-art50-chatbot.vercel.app/": 200,
   "https://pp16-triaje-correo.vercel.app/": 200
  },
- "errores_js": [],
+ "errores_js": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ],
  "axe_total": 0
 }

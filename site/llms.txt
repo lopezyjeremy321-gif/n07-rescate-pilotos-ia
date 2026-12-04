@@ -1,10 +1,12 @@
-# AI pilot rescue: from demo to production, US$750 diagnostic
+# AI pilot rescue for companies, US$750 diagnostic
 
 > AI pilot worked in the demo but not in production? Fixed-price US$750 diagnostic, then hardening: evaluation set, human approval, traces and cost caps.
 
 ## Pages
-- [AI pilot rescue: from demo to production, US$750 diagnostic](https://n07-rescate-pilotos-ia.vercel.app/ai-rescue/): AI pilot worked in the demo but not in production? Fixed-price US$750 diagnostic, then hardening: evaluation set, human approval, traces and cost caps.
-- [Rescate de pilotos de IA: de la demo a producción](https://n07-rescate-pilotos-ia.vercel.app/es/rescate-ia/): ¿Su piloto de IA funcionaba en la demo pero no en producción? Diagnóstico de US$750 a precio fijo y luego endurecimiento: evaluación, aprobación y costos.
+- [AI pilot rescue for companies, US$750 diagnostic | Jeiperd](https://n07-rescate-pilotos-ia.vercel.app/ai-rescue/): AI pilot worked in the demo but not in production? Fixed-price US$750 diagnostic, then hardening: evaluation set, human approval, traces and cost caps.
+- [AI maintenance for production LLM apps | Jeiperd](https://n07-rescate-pilotos-ia.vercel.app/ai-maintenance/): Monthly AI maintenance from US$500: evaluation run, cost and trace review and a written report; Plus adds guardrail updates. Book a 15-min call.
+- [Mantenimiento de IA para apps en producción | Jeiperd](https://n07-rescate-pilotos-ia.vercel.app/es/mantenimiento-ia/): Mantenimiento mensual de IA desde US$500: evaluación, revisión de costos y trazas e informe escrito; el Plus ajusta las barreras. Agende 15 minutos.
+- [Rescate de pilotos de IA para empresas | Jeiperd](https://n07-rescate-pilotos-ia.vercel.app/es/rescate-ia/): ¿Su piloto de IA funcionaba en la demo pero no en producción? Diagnóstico de US$750 a precio fijo y luego endurecimiento: evaluación, aprobación y costos.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/

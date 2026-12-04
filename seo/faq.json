@@ -14,7 +14,7 @@
     },
     {
       "q": "How much is monthly maintenance for an AI assistant already in production, and what does it include?",
-      "a": "US$500 to US$1,500 per month for a monthly evaluation run, a cost and trace review, and guardrail updates when the model or prompt changes."
+      "a": "US$500 to US$1,500 per month. Basic covers a monthly evaluation run, a cost and trace review and a written report; Plus adds guardrail updates and up to 8 hours of changes a month."
     },
     {
       "q": "Our AI API bill doubled and nobody knows which feature caused it. Can you fix that?",
@@ -82,7 +82,7 @@
     },
     {
       "q": "What is the difference between the US$500 and US$1,500 monthly AI maintenance options?",
-      "a": "Both are monthly plans that cover the evaluation run, the cost and trace review and guardrail updates; Basic is US$500 and Plus US$1,500 per month. Which one fits your system is best decided on a 15-minute call."
+      "a": "Basic (US$500 a month) covers the evaluation run, the cost and trace review and a written report. Plus (US$1,500) adds guardrail updates and up to 8 hours of changes a month."
     },
     {
       "q": "Do I have to buy the diagnostic before hiring you to harden our AI assistant?",
@@ -216,7 +216,7 @@
     },
     {
       "q": "¿Cuánto cuesta el mantenimiento mensual de un asistente de IA ya en producción y qué incluye?",
-      "a": "De US$500 a US$1.500 al mes por una evaluación mensual, la revisión de costos y trazas, y el ajuste de las barreras cuando cambia el modelo o el prompt."
+      "a": "De US$500 a US$1.500 al mes. El Básico incluye una evaluación mensual, la revisión de costos y trazas y un informe escrito; el Plus añade el ajuste de las barreras y hasta 8 horas de cambios al mes."
     },
     {
       "q": "La factura de la API de IA se duplicó y nadie sabe qué función fue. ¿Puede arreglarlo?",
@@ -284,7 +284,7 @@
     },
     {
       "q": "¿Qué diferencia hay entre las opciones de mantenimiento de IA de US$500 y de US$1.500 al mes?",
-      "a": "Las dos son planes mensuales con la evaluación, la revisión de costos y trazas y el ajuste de barreras; el Básico cuesta US$500 y el Plus US$1.500 al mes. Cuál encaja con su sistema conviene decidirlo en una llamada de 15 minutos."
+      "a": "El Básico (US$500 al mes) incluye la evaluación, la revisión de costos y trazas y un informe escrito. El Plus (US$1.500) añade el ajuste de las barreras y hasta 8 horas de cambios al mes."
     },
     {
       "q": "¿Tengo que comprar el diagnóstico antes de contratar el endurecimiento de nuestro asistente de IA?",
@@ -401,6 +401,410 @@
     {
       "q": "¿Qué diferencia hay entre un conjunto de evaluación y las barreras de seguridad en una aplicación con LLM?",
       "a": "El conjunto de evaluación mide la calidad de las respuestas antes de publicar un cambio. Las barreras actúan en cada petición y bloquean entradas peligrosas, fugas entre usuarios y salidas inseguras. Hacen falta las dos."
+    }
+  ],
+  "/ai-maintenance/": [
+    {
+      "q": "How much does monthly maintenance for an LLM app in production cost?",
+      "a": "Basic is US$500 a month and Plus is US$1,500 a month, both paid by card through Creem."
+    },
+    {
+      "q": "What does the Basic AI maintenance plan include?",
+      "a": "A monthly evaluation run compared with the previous month, a review of costs and traces, and a written report."
+    },
+    {
+      "q": "What does the Plus AI maintenance plan add over Basic?",
+      "a": "Guardrail updates when the model or prompt changes, and up to 8 hours of changes a month, on top of everything in Basic."
+    },
+    {
+      "q": "How do I choose between Basic and Plus AI maintenance?",
+      "a": "Basic fits a system that mostly needs watching; Plus fits one that changes often and needs guardrail updates and hands-on changes each month. A 15-minute call helps decide."
+    },
+    {
+      "q": "What is an evaluation set for an AI assistant?",
+      "a": "A fixed list of real questions or tasks with the expected answer and a pass threshold. Running it the same way each month shows whether quality went up or down."
+    },
+    {
+      "q": "Why run the evaluation set every month if nothing changed on our side?",
+      "a": "Because things change outside your code: providers update models, and usage shifts. A monthly run catches drift before customers do."
+    },
+    {
+      "q": "What does model drift mean for a chatbot or AI agent?",
+      "a": "The same prompt starts giving different answers over time, usually after a model update or a change in the data it uses. It is hard to see without a fixed evaluation set."
+    },
+    {
+      "q": "What is a trace in an LLM application?",
+      "a": "A record of what happened for one answer: the input, the prompt, the model, tools called, the output and the cost. Traces let you explain why it said what it said."
+    },
+    {
+      "q": "What does a monthly cost review of an AI app look at?",
+      "a": "Spending per feature, per user or per conversation, using your invoices and traces, so a jump in the bill can be traced to its cause."
+    },
+    {
+      "q": "What are guardrails in an AI application?",
+      "a": "Checks around the model that block or correct unsafe inputs and outputs, such as prompt injection attempts or answers outside the allowed topics."
+    },
+    {
+      "q": "Why do guardrails need updating when the model changes?",
+      "a": "A new model can react differently to the same attack or edge case, so rules tuned for the old model may stop working or block valid answers."
+    },
+    {
+      "q": "What can be done with the 8 hours of changes in the Plus plan?",
+      "a": "Small changes to the system each month, such as prompt adjustments, new evaluation cases or guardrail tweaks. Larger work is quoted separately."
+    },
+    {
+      "q": "Is the monthly AI maintenance report written or a call?",
+      "a": "Written. Work is done through written reports, recorded videos and short calls."
+    },
+    {
+      "q": "What languages do you write the AI maintenance report in?",
+      "a": "English or Spanish. Spanish is the native language; written English is used for reports and spoken English is intermediate."
+    },
+    {
+      "q": "Which tech stacks does AI maintenance support?",
+      "a": "Python and JavaScript, OpenAI, Anthropic and open models, LangChain, LlamaIndex, n8n or plain code."
+    },
+    {
+      "q": "Do I need the hardening phase before buying AI maintenance?",
+      "a": "Maintenance needs something to measure, such as an evaluation set and traces, which the hardening phase builds. If your pilot lacks them, start with the US$750 diagnostic."
+    },
+    {
+      "q": "Can you maintain an AI assistant that someone else built?",
+      "a": "Possibly, but the first step is the fixed-price diagnostic to see what exists: evaluation, traces, cost caps and guardrails."
+    },
+    {
+      "q": "What happens if the monthly evaluation run fails the threshold?",
+      "a": "The report says which cases failed and the likely cause. On Plus, fixes can use the monthly change hours; on Basic, they are quoted."
+    },
+    {
+      "q": "Does AI maintenance include 24/7 on-call support?",
+      "a": "No on-call service is listed. Maintenance is a monthly cycle of evaluation, review and report."
+    },
+    {
+      "q": "Does AI maintenance cover our API bills from OpenAI or Anthropic?",
+      "a": "No. Model and hosting costs stay on your accounts; the maintenance fee covers the work."
+    },
+    {
+      "q": "How is AI maintenance paid?",
+      "a": "Monthly, by card through Creem, which acts as merchant of record and handles tax and invoices."
+    },
+    {
+      "q": "Who owns the evaluation set and guardrails built for us?",
+      "a": "What is built for you is yours. The reusable kit used to build it stays the provider's tool."
+    },
+    {
+      "q": "What access does monthly AI maintenance need?",
+      "a": "The minimum access agreed in the contract, such as read access to traces, logs and cost reports and the ability to run the evaluation set."
+    },
+    {
+      "q": "Is our data kept confidential during AI maintenance?",
+      "a": "Access is agreed in writing with least privilege, and the diagnostic is done under NDA; the same care applies to maintenance."
+    },
+    {
+      "q": "Can AI maintenance help with the EU AI Act Article 50 notice?",
+      "a": "The notice is built during hardening. Maintenance can check it is still shown after changes; it is not legal advice."
+    },
+    {
+      "q": "Does maintenance keep human approval working for actions with consequences?",
+      "a": "The evaluation and trace review can check that actions still wait for a person and that approvals are logged."
+    },
+    {
+      "q": "Our provider is deprecating a model; what does maintenance do?",
+      "a": "Run the evaluation set on the replacement model before switching, so you see if it passes the threshold. On Plus, guardrails are updated for the new model."
+    },
+    {
+      "q": "How quickly will maintenance notice a quality drop?",
+      "a": "At the next monthly run, at the latest. That is why the evaluation set should also run before every deploy, as set up in hardening."
+    },
+    {
+      "q": "Can maintenance reduce our LLM costs?",
+      "a": "The cost review shows where the money goes. Whether to change models, caching or caps is decided with you."
+    },
+    {
+      "q": "What are cost caps in an AI application?",
+      "a": "Limits on spending per user, per feature or per period, so a loop or abuse can't run up the bill without anyone noticing."
+    },
+    {
+      "q": "Is AI maintenance worth it for a small internal assistant?",
+      "a": "If few people use it and it rarely changes, a periodic re-run may be enough. Maintenance pays off when the assistant is used by customers or takes actions."
+    },
+    {
+      "q": "Can we pause or stop AI maintenance?",
+      "a": "Ask about the terms on the first call; the plans are monthly subscriptions."
+    },
+    {
+      "q": "Does AI maintenance include building new features?",
+      "a": "No. Plus includes up to 8 hours of changes a month; new features are quoted as a separate phase."
+    },
+    {
+      "q": "What is prompt injection and does maintenance test for it?",
+      "a": "It is when input text tries to override the assistant's instructions. Attack cases can be kept in the evaluation set and rerun each month."
+    },
+    {
+      "q": "Why does the report compare with the previous month?",
+      "a": "Because a single score says little. Comparing month to month shows whether quality, cost or failures are moving."
+    },
+    {
+      "q": "Can I watch a short explanation of AI maintenance?",
+      "a": "Yes. There is a 30-second video on this page, with English and Spanish captions."
+    },
+    {
+      "q": "Does maintenance work with n8n or no-code automations?",
+      "a": "Yes, n8n is among the supported stacks. The evaluation and cost review work the same way."
+    },
+    {
+      "q": "What is the difference between AI maintenance and AI monitoring tools?",
+      "a": "Tools collect data. Maintenance is a person who runs the evaluation, reads the traces and costs and writes what to do."
+    },
+    {
+      "q": "Can maintenance cover more than one AI assistant?",
+      "a": "Book a 15-minute call to agree the scope before subscribing."
+    },
+    {
+      "q": "Who does the monthly AI maintenance work?",
+      "a": "Jeremy López, working remotely from the Dominican Republic (UTC-4)."
+    },
+    {
+      "q": "How do I start AI maintenance?",
+      "a": "Book a 15-minute call to check that the system has what maintenance needs, then subscribe to Basic or Plus."
+    },
+    {
+      "q": "What if our AI pilot isn't in production yet?",
+      "a": "Then start with the fixed-price diagnostic and the hardening phases; maintenance is for systems already in production."
+    },
+    {
+      "q": "Can maintenance help us explain an AI answer to a customer?",
+      "a": "Yes, if traces are recorded: the trace shows the input, prompt, model and tools behind that answer."
+    },
+    {
+      "q": "Does the evaluation set grow over time?",
+      "a": "It can. New failure cases found in traces or reported by users can be added, which on Plus fits in the monthly change hours."
+    },
+    {
+      "q": "Is AI maintenance billed per hour?",
+      "a": "No. It is a fixed monthly fee: US$500 for Basic or US$1,500 for Plus."
+    },
+    {
+      "q": "Will maintenance change our prompts without telling us?",
+      "a": "No. Changes are agreed with you and recorded in the monthly report."
+    },
+    {
+      "q": "Can maintenance tell us if a cheaper model would pass our evaluation?",
+      "a": "The evaluation set can be run on another model to compare. Deciding to switch stays with you."
+    },
+    {
+      "q": "Do you sign an NDA for AI maintenance?",
+      "a": "The diagnostic is done under NDA and access terms are set in the contract; ask for your NDA on the first call."
+    },
+    {
+      "q": "What does a written AI maintenance report contain?",
+      "a": "The evaluation results against last month, cost and trace findings, and what to change next."
+    },
+    {
+      "q": "How do I book a call about AI maintenance?",
+      "a": "Use the 15-minute booking link on this page or write to jeremy@jeiperdservices.com."
+    }
+  ],
+  "/es/mantenimiento-ia/": [
+    {
+      "q": "¿Cuánto cuesta el mantenimiento mensual de una aplicación LLM en producción?",
+      "a": "El plan Básico cuesta US$500 al mes y el Plus US$1.500 al mes, ambos con tarjeta a través de Creem."
+    },
+    {
+      "q": "¿Qué incluye el plan Básico de mantenimiento de IA?",
+      "a": "Una evaluación mensual comparada con el mes anterior, una revisión de costos y trazas, y un informe escrito."
+    },
+    {
+      "q": "¿Qué añade el plan Plus de mantenimiento de IA sobre el Básico?",
+      "a": "El ajuste de las barreras cuando cambia el modelo o el prompt y hasta 8 horas de cambios al mes, además de todo lo del Básico."
+    },
+    {
+      "q": "¿Cómo elijo entre el mantenimiento Básico y el Plus?",
+      "a": "El Básico sirve para un sistema que sobre todo hay que vigilar; el Plus, para uno que cambia a menudo y necesita ajustes y cambios cada mes. Una llamada de 15 minutos ayuda a decidir."
+    },
+    {
+      "q": "¿Qué es un conjunto de evaluación para un asistente de IA?",
+      "a": "Una lista fija de preguntas o tareas reales con su respuesta esperada y un umbral de aprobado. Pasarla igual cada mes muestra si la calidad sube o baja."
+    },
+    {
+      "q": "¿Por qué pasar la evaluación cada mes si no cambiamos nada?",
+      "a": "Porque cambian cosas fuera de su código: los proveedores actualizan modelos y el uso se mueve. Una evaluación mensual detecta la deriva antes que sus clientes."
+    },
+    {
+      "q": "¿Qué significa la deriva del modelo en un chatbot o agente de IA?",
+      "a": "El mismo prompt empieza a dar respuestas distintas con el tiempo, normalmente tras una actualización del modelo o un cambio en los datos. Sin un conjunto de evaluación fijo cuesta verlo."
+    },
+    {
+      "q": "¿Qué es una traza en una aplicación LLM?",
+      "a": "El registro de lo que pasó en una respuesta: la entrada, el prompt, el modelo, las herramientas usadas, la salida y el costo. Las trazas permiten explicar por qué dijo lo que dijo."
+    },
+    {
+      "q": "¿Qué mira la revisión mensual de costos de una app de IA?",
+      "a": "El gasto por función, por usuario o por conversación, con sus facturas y trazas, para saber de dónde viene un salto en la factura."
+    },
+    {
+      "q": "¿Qué son las barreras de seguridad en una aplicación de IA?",
+      "a": "Comprobaciones alrededor del modelo que bloquean o corrigen entradas y salidas peligrosas, como intentos de inyección de prompt o respuestas fuera de los temas permitidos."
+    },
+    {
+      "q": "¿Por qué hay que ajustar las barreras cuando cambia el modelo?",
+      "a": "Un modelo nuevo puede reaccionar distinto al mismo ataque o caso límite, así que reglas pensadas para el anterior pueden dejar de funcionar o bloquear respuestas válidas."
+    },
+    {
+      "q": "¿Qué se puede hacer con las 8 horas de cambios del plan Plus?",
+      "a": "Cambios pequeños cada mes, como ajustes de prompt, casos nuevos de evaluación o retoques de las barreras. El trabajo mayor se presupuesta aparte."
+    },
+    {
+      "q": "¿El informe mensual de mantenimiento es escrito o una llamada?",
+      "a": "Escrito. El trabajo va por informes escritos, videos grabados y llamadas cortas."
+    },
+    {
+      "q": "¿En qué idioma llega el informe de mantenimiento de IA?",
+      "a": "En español o inglés. El español es la lengua materna; el inglés se usa por escrito y el hablado es intermedio."
+    },
+    {
+      "q": "¿Con qué tecnologías funciona el mantenimiento de IA?",
+      "a": "Python y JavaScript, OpenAI, Anthropic y modelos abiertos, LangChain, LlamaIndex, n8n o código propio."
+    },
+    {
+      "q": "¿Necesito la fase de endurecimiento antes de contratar el mantenimiento?",
+      "a": "El mantenimiento necesita algo que medir, como un conjunto de evaluación y trazas, que se construyen en el endurecimiento. Si su piloto no los tiene, empiece por el diagnóstico de US$750."
+    },
+    {
+      "q": "¿Puede mantener un asistente de IA que construyó otra persona?",
+      "a": "Puede ser, pero el primer paso es el diagnóstico de precio fijo para ver qué hay: evaluación, trazas, topes de costo y barreras."
+    },
+    {
+      "q": "¿Qué pasa si la evaluación mensual no llega al umbral?",
+      "a": "El informe dice qué casos fallaron y la causa probable. En el Plus, los arreglos pueden usar las horas de cambios del mes; en el Básico, se presupuestan."
+    },
+    {
+      "q": "¿El mantenimiento de IA incluye guardia 24/7?",
+      "a": "No figura un servicio de guardia. El mantenimiento es un ciclo mensual de evaluación, revisión e informe."
+    },
+    {
+      "q": "¿El mantenimiento cubre nuestras facturas de la API de OpenAI o Anthropic?",
+      "a": "No. Los costos del modelo y del alojamiento siguen en sus cuentas; la cuota cubre el trabajo."
+    },
+    {
+      "q": "¿Cómo se paga el mantenimiento de IA?",
+      "a": "Cada mes, con tarjeta a través de Creem, que es el comercio registrado y se ocupa de impuestos y facturas."
+    },
+    {
+      "q": "¿De quién son el conjunto de evaluación y las barreras que se construyen?",
+      "a": "Lo que se construye para usted es suyo. El kit reutilizable con que se construye sigue siendo la herramienta del proveedor."
+    },
+    {
+      "q": "¿Qué acceso necesita el mantenimiento mensual de IA?",
+      "a": "El mínimo acordado en el contrato, como lectura de trazas, registros e informes de costos y la posibilidad de pasar el conjunto de evaluación."
+    },
+    {
+      "q": "¿Nuestros datos se mantienen confidenciales durante el mantenimiento?",
+      "a": "El acceso se acuerda por escrito con el mínimo privilegio y el diagnóstico se hace con NDA; el mismo cuidado aplica al mantenimiento."
+    },
+    {
+      "q": "¿El mantenimiento ayuda con el aviso del artículo 50 del AI Act?",
+      "a": "El aviso se construye en el endurecimiento. El mantenimiento puede comprobar que sigue apareciendo tras los cambios; no es asesoría legal."
+    },
+    {
+      "q": "¿El mantenimiento comprueba que la aprobación humana sigue funcionando?",
+      "a": "La evaluación y la revisión de trazas pueden comprobar que las acciones con consecuencias siguen esperando a una persona y que las aprobaciones quedan registradas."
+    },
+    {
+      "q": "Nuestro proveedor va a retirar el modelo que usamos; ¿qué hace el mantenimiento?",
+      "a": "Pasa el conjunto de evaluación con el modelo de reemplazo antes del cambio, para ver si llega al umbral. En el Plus, se ajustan las barreras para el modelo nuevo."
+    },
+    {
+      "q": "¿Cuánto tarda el mantenimiento en notar una bajada de calidad?",
+      "a": "Como mucho, hasta la siguiente evaluación mensual. Por eso la evaluación también debe pasar antes de cada despliegue, como se deja montado en el endurecimiento."
+    },
+    {
+      "q": "¿El mantenimiento puede bajar nuestros costos de LLM?",
+      "a": "La revisión de costos muestra a dónde va el dinero. Cambiar de modelo, usar caché o poner topes se decide con usted."
+    },
+    {
+      "q": "¿Qué son los topes de costo en una aplicación de IA?",
+      "a": "Límites de gasto por usuario, por función o por periodo, para que un bucle o un abuso no dispare la factura sin que nadie lo note."
+    },
+    {
+      "q": "¿Vale la pena el mantenimiento para un asistente interno pequeño?",
+      "a": "Si lo usan pocas personas y casi no cambia, quizá baste una evaluación de vez en cuando. Compensa cuando lo usan clientes o cuando ejecuta acciones."
+    },
+    {
+      "q": "¿Podemos pausar o dejar el mantenimiento de IA?",
+      "a": "Pregunte por las condiciones en la primera llamada; los planes son suscripciones mensuales."
+    },
+    {
+      "q": "¿El mantenimiento incluye crear funciones nuevas?",
+      "a": "No. El Plus incluye hasta 8 horas de cambios al mes; las funciones nuevas se presupuestan como una fase aparte."
+    },
+    {
+      "q": "¿Qué es la inyección de prompt y la prueba el mantenimiento?",
+      "a": "Es cuando un texto de entrada intenta saltarse las instrucciones del asistente. Los casos de ataque pueden quedar en el conjunto de evaluación y repetirse cada mes."
+    },
+    {
+      "q": "¿Por qué el informe compara con el mes anterior?",
+      "a": "Porque una sola puntuación dice poco. Comparar mes a mes muestra si la calidad, el costo o los fallos se están moviendo."
+    },
+    {
+      "q": "¿Puedo ver una explicación corta del mantenimiento de IA?",
+      "a": "Sí. En esta página hay un video de 30 segundos con subtítulos en español e inglés."
+    },
+    {
+      "q": "¿El mantenimiento sirve para n8n o automatizaciones sin código?",
+      "a": "Sí, n8n está entre las tecnologías con las que se trabaja. La evaluación y la revisión de costos funcionan igual."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el mantenimiento de IA y una herramienta de monitoreo?",
+      "a": "Las herramientas recogen datos. El mantenimiento es una persona que pasa la evaluación, lee trazas y costos y escribe qué hacer."
+    },
+    {
+      "q": "¿El mantenimiento puede cubrir más de un asistente de IA?",
+      "a": "Reserve una llamada de 15 minutos para acordar el alcance antes de suscribirse."
+    },
+    {
+      "q": "¿Quién hace el trabajo de mantenimiento mensual?",
+      "a": "Jeremy López, en remoto desde República Dominicana (UTC-4)."
+    },
+    {
+      "q": "¿Cuál es el primer paso para contratar el mantenimiento de IA?",
+      "a": "Reserve una llamada de 15 minutos para comprobar que el sistema tiene lo que necesita el mantenimiento y después suscríbase al Básico o al Plus."
+    },
+    {
+      "q": "¿Y si nuestro piloto de IA todavía no está en producción?",
+      "a": "Entonces empiece por el diagnóstico de precio fijo y las fases de endurecimiento; el mantenimiento es para sistemas ya en producción."
+    },
+    {
+      "q": "¿El mantenimiento ayuda a explicar a un cliente una respuesta de la IA?",
+      "a": "Sí, si se registran trazas: la traza muestra la entrada, el prompt, el modelo y las herramientas detrás de esa respuesta."
+    },
+    {
+      "q": "¿El conjunto de evaluación crece con el tiempo?",
+      "a": "Puede crecer. Los fallos nuevos que aparecen en las trazas o que avisan los usuarios se pueden añadir, y en el Plus caben en las horas de cambios del mes."
+    },
+    {
+      "q": "¿El mantenimiento de IA se cobra por horas?",
+      "a": "No. Es una cuota mensual fija: US$500 el Básico o US$1.500 el Plus."
+    },
+    {
+      "q": "¿El mantenimiento cambiará nuestros prompts sin avisar?",
+      "a": "No. Los cambios se acuerdan con usted y quedan anotados en el informe mensual."
+    },
+    {
+      "q": "¿El mantenimiento puede decirnos si un modelo más barato pasaría la evaluación?",
+      "a": "El conjunto de evaluación se puede pasar con otro modelo para comparar. La decisión de cambiar es suya."
+    },
+    {
+      "q": "¿Firman un NDA para el mantenimiento de IA?",
+      "a": "El diagnóstico se hace con NDA y las condiciones de acceso van en el contrato; pida su NDA en la primera llamada."
+    },
+    {
+      "q": "¿Qué trae un informe escrito de mantenimiento de IA?",
+      "a": "Los resultados de la evaluación frente al mes anterior, lo encontrado en costos y trazas, y qué cambiar después."
+    },
+    {
+      "q": "¿Cómo reservo una llamada sobre el mantenimiento de IA?",
+      "a": "Use el enlace para agendar 15 minutos de esta página o escriba a jeremy@jeiperdservices.com."
     }
   ]
 }

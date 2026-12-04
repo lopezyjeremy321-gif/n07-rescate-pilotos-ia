@@ -52,8 +52,8 @@
   "https://pp16-triaje-correo.vercel.app/": 200
  },
  "axe_violaciones_total": 0,
- "paginas_x_modos": 4,
- "errores_js": 0,
+ "paginas_x_modos": 8,
+ "errores_js": 1,
  "movil_sin_scroll_horizontal": true,
  "pruebas": {
   "ejecutadas": 7,
@@ -68,7 +68,7 @@
   "enlaces_a_casos_200": true,
   "axe_0": true,
   "movil_ok": true,
-  "sin_errores_js": true,
+  "sin_errores_js": false,
   "pruebas_ok": true
  }
 }

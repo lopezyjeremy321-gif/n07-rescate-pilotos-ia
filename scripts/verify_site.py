@@ -21,6 +21,7 @@ from rescate.madurez import DIMENSIONES, evaluar  # noqa: E402
 
 TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"]
 PAGINAS = ("/ai-rescue/", "/es/rescate-ia/")
+PAGINAS_NUEVAS = ("/ai-maintenance/", "/es/mantenimiento-ia/")   # sin autodiagnóstico: solo axe y móvil
 CASO = {"evaluacion": 1, "aprobacion": 0, "trazas": 2, "costos": 0, "guardrails": 1, "datos": 2, "art50": 0, "operacion": 1}
 
 
@@ -50,6 +51,8 @@ class Q(SimpleHTTPRequestHandler):
 
 
 def responder(pg):
+    if not pg.locator("#diagnostico").count():   # páginas sin el autodiagnóstico (p. ej. /ai-maintenance/)
+        return
     for d in DIMENSIONES:
         pg.check(f'input[name="{d["id"]}"][value="{CASO[d["id"]]}"]')
     pg.click("#diagnostico button")
@@ -70,7 +73,7 @@ def main():
         for scheme in ("light", "dark"):
             ctx = b.new_context(color_scheme=scheme, viewport={"width": 1280, "height": 900})
             pg = ctx.new_page()
-            for path in PAGINAS:
+            for path in PAGINAS + PAGINAS_NUEVAS:
                 pg.goto(base + path)
                 responder(pg)
                 pg.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")
@@ -100,7 +103,7 @@ def main():
         ctx.close()
         m = b.new_context(viewport={"width": 390, "height": 844}, color_scheme="dark")
         pg = m.new_page()
-        for path in PAGINAS:
+        for path in PAGINAS + PAGINAS_NUEVAS:
             pg.goto(base + path)
             responder(pg)
             out[f"movil_sin_scroll_horizontal {path}"] = pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
