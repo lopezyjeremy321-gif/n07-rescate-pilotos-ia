@@ -1,18 +1,406 @@
 {
   "/": [
-    {"q": "How much does it cost to diagnose an AI pilot that worked in the demo but fails in production?", "a": "US$750 at a fixed price. The diagnostic takes one week, read-only, and covers architecture, costs, quality and risks."},
-    {"q": "What do I get from the US$750 AI pilot diagnostic?", "a": "A written report with a maturity score per dimension, a risk map and a prioritized plan with effort and estimated savings. The report is yours to keep, even if you stop there."},
-    {"q": "How much does it cost to harden an AI pilot for production after the diagnostic?", "a": "Hardening runs US$3,000 to US$12,000, in phases with milestones and measurable acceptance criteria. It covers an evaluation set with a pass threshold, human approval before actions, traces for every answer, cost caps, guardrails and an AI Act Art. 50 notice for the EU."},
-    {"q": "How much is monthly maintenance for an AI assistant already in production, and what does it include?", "a": "US$500 to US$1,500 per month for a monthly evaluation run, a cost and trace review, and guardrail updates when the model or prompt changes."},
-    {"q": "Our AI API bill doubled and nobody knows which feature caused it. Can you fix that?", "a": "Cost control is one of the eight production dimensions I assess and build in: hardening adds cost and trace tracking with caps, so you can see the cost per conversation and set hard limits."},
-    {"q": "Who owns the code you build to take our AI pilot to production?", "a": "What I build for you is yours. The reusable kit I bring, with human-approval middleware, cost and trace tracking, an evaluation runner and guardrails, stays my tool."}
+    {
+      "q": "How much does it cost to diagnose an AI pilot that worked in the demo but fails in production?",
+      "a": "US$750 at a fixed price. The diagnostic takes one week, read-only, and covers architecture, costs, quality and risks."
+    },
+    {
+      "q": "What do I get from the US$750 AI pilot diagnostic?",
+      "a": "A written report with a maturity score per dimension, a risk map and a prioritized plan with effort and estimated savings. The report is yours to keep, even if you stop there."
+    },
+    {
+      "q": "How much does it cost to harden an AI pilot for production after the diagnostic?",
+      "a": "Hardening runs US$3,000 to US$12,000, in phases with milestones and measurable acceptance criteria. It covers an evaluation set with a pass threshold, human approval before actions, traces for every answer, cost caps, guardrails and an AI Act Art. 50 notice for the EU."
+    },
+    {
+      "q": "How much is monthly maintenance for an AI assistant already in production, and what does it include?",
+      "a": "US$500 to US$1,500 per month for a monthly evaluation run, a cost and trace review, and guardrail updates when the model or prompt changes."
+    },
+    {
+      "q": "Our AI API bill doubled and nobody knows which feature caused it. Can you fix that?",
+      "a": "Cost control is one of the eight production dimensions I assess and build in: hardening adds cost and trace tracking with caps, so you can see the cost per conversation and set hard limits."
+    },
+    {
+      "q": "Who owns the code you build to take our AI pilot to production?",
+      "a": "What I build for you is yours. The reusable kit I bring, with human-approval middleware, cost and trace tracking, an evaluation runner and guardrails, stays my tool."
+    },
+    {
+      "q": "What are the eight dimensions checked in an AI production readiness assessment?",
+      "a": "Evaluation set, human approval, traceability, cost control, guardrails, data and permissions, the AI notice under EU AI Act Art. 50, and ownership with a runbook. The diagnostic scores each one with the evidence found."
+    },
+    {
+      "q": "How is the maturity score in the AI pilot diagnostic calculated?",
+      "a": "Each dimension gets a level from 0 to 3: 0 doesn't exist, 1 manual or partial, 2 exists and is measured, 3 automated and monitored. Every level cites the evidence seen, and the report adds an overall readiness score out of 100."
+    },
+    {
+      "q": "Is there a free way to check whether my AI assistant is ready for production before paying for anything?",
+      "a": "Yes, the 8-question self-diagnostic on the page. It runs in your browser, sends nothing, and gives you a score, a recommended route, a project range and the gaps to tackle first."
+    },
+    {
+      "q": "Is the online self-diagnostic score the same as the paid US$750 diagnostic?",
+      "a": "No. The self-diagnostic reflects your own 8 answers. The paid diagnostic reads your code, configuration, logs and costs, and every score is backed by evidence found in them."
+    },
+    {
+      "q": "What sections does the written AI pilot diagnostic report contain?",
+      "a": "A one-page summary with a verdict, the maturity score with evidence, architecture and costs, a quality review of real conversations, a risk map, a prioritized plan, and a section listing what was not reviewed and why."
+    },
+    {
+      "q": "How are the estimated savings in the AI diagnostic plan calculated?",
+      "a": "With your own data, and the formula is shown next to each figure. If there isn't enough data, the report says not estimable yet instead of guessing a number."
+    },
+    {
+      "q": "What verdict can the diagnostic give about whether my AI pilot is worth saving?",
+      "a": "One of three: salvageable with a narrow project, salvageable with a broader project, or not worth it, always with the reasons written out."
+    },
+    {
+      "q": "How does a phased contract for hardening an AI assistant work?",
+      "a": "Each phase has a fixed price, deliverables and measurable acceptance criteria. The next phase starts only when you sign off the previous one, or when 5 business days pass without written objections."
+    },
+    {
+      "q": "What are examples of measurable acceptance criteria when taking an LLM app to production?",
+      "a": "The evaluation set passes a set threshold before deploy, no tool with side effects runs without a logged approval, every answer has a trace, no user exceeds a daily cost for 14 days, and an OWASP LLM Top 10 test suite passes."
+    },
+    {
+      "q": "How are the hardening phases paid?",
+      "a": "Each phase is paid 50% when it starts and 50% when it is accepted against its criteria."
+    },
+    {
+      "q": "Who pays the OpenAI, Anthropic or cloud bills while you harden our AI pilot?",
+      "a": "You do. Model and infrastructure costs are paid by the client; the fees cover the work only."
+    },
+    {
+      "q": "Can we stop after one hardening phase if we don't want to continue?",
+      "a": "Yes. Either party can stop after any phase, and work done in the current phase is paid pro rata."
+    },
+    {
+      "q": "What happens if we ask for something outside the scope of the current phase?",
+      "a": "It becomes a written change request with its own price and timeline, so the phase you already agreed doesn't silently grow."
+    },
+    {
+      "q": "How do I pay for the AI pilot diagnostic, and who issues the invoice?",
+      "a": "Through a secure Creem checkout on the page. Creem is the merchant of record, so it handles the tax and the invoice."
+    },
+    {
+      "q": "What is the difference between the US$500 and US$1,500 monthly AI maintenance options?",
+      "a": "Both are monthly plans that cover the evaluation run, the cost and trace review and guardrail updates; Basic is US$500 and Plus US$1,500 per month. Which one fits your system is best decided on a 15-minute call."
+    },
+    {
+      "q": "Do I have to buy the diagnostic before hiring you to harden our AI assistant?",
+      "a": "Yes. The diagnostic is phase 0, and the hardening phases follow the prioritized plan it produces."
+    },
+    {
+      "q": "Is the AI pilot diagnostic a certification of our system?",
+      "a": "No. It is a written technical review with evidence, a risk map and a plan. It is not a certification or a legal opinion."
+    },
+    {
+      "q": "Will our AI assistant stop making mistakes after it's hardened?",
+      "a": "No one can promise an AI system never fails. What hardening gives you is measurement: acceptance criteria, an evaluation set that catches regressions before deploy, and traces to explain any answer."
+    },
+    {
+      "q": "Will you make changes directly in our production environment during the project?",
+      "a": "Only through your own change process. Access is least-privilege, with named accounts and MFA, under a mutual NDA."
+    },
+    {
+      "q": "What happens to copies of our data after each phase of the AI project?",
+      "a": "Working copies are deleted 30 days after each phase."
+    },
+    {
+      "q": "Why does my AI chatbot give a great answer on Monday and a wrong one on Tuesday?",
+      "a": "Usually something changed, such as the prompt, the model, the documents or the retrieval, and nothing measured it. A fixed evaluation set run before every change, plus traces per answer, shows which change caused the drop."
+    },
+    {
+      "q": "Our legal team won't let the AI assistant send anything without a person checking it. How do we get past the toy stage?",
+      "a": "By making that check part of the system: actions with consequences wait for a person to approve them, and every approval is recorded in an audit log. Legal keeps control and the assistant does real work."
+    },
+    {
+      "q": "A customer asked why our AI said something and nobody could explain it. What is missing?",
+      "a": "Traceability. For any answer you should be able to see which documents, which prompt version and which model produced it; hardening adds a trace for every answer."
+    },
+    {
+      "q": "How do you put a hard spending cap per user and per day on an LLM application?",
+      "a": "By tracking the cost of every call per user and conversation, and blocking calls once a user or the whole app reaches its daily limit. The cap is then checked as an acceptance criterion over several days."
+    },
+    {
+      "q": "What is prompt injection, and how do guardrails protect an AI app against it?",
+      "a": "Prompt injection is text in a message or document that tries to override the app's instructions. Guardrails check inputs and outputs, limit what tools can do and are tested with attack cases, which lowers the risk without removing it."
+    },
+    {
+      "q": "What is the OWASP Top 10 for LLM applications?",
+      "a": "It is a community list of the main security risks in apps built on language models, such as prompt injection, sensitive information disclosure and excessive agency. Hardening uses a test suite based on it as an acceptance criterion."
+    },
+    {
+      "q": "Why should an AI agent have its own least-privilege account instead of using an admin key?",
+      "a": "So it can only reach the data and systems it actually needs. If it is manipulated or makes a mistake, the damage is limited to what that account can touch."
+    },
+    {
+      "q": "What does Article 50 of the EU AI Act ask of a customer-facing chatbot?",
+      "a": "In general, that people are told they are interacting with an AI unless it is obvious. Hardening adds a notice before the first message and a log you can show. This is not legal advice."
+    },
+    {
+      "q": "Does the EU AI Act matter for my company if we are based outside the EU?",
+      "a": "It can, if your AI system is offered to or used by people in the EU. Whether it applies to you is a question for your lawyer; this is not legal advice."
+    },
+    {
+      "q": "What is an AI runbook, and why does an assistant need a named owner?",
+      "a": "A runbook says what to do when the assistant fails and how to switch it off quickly. A named owner makes sure someone is responsible for it, so it doesn't become orphaned when people leave."
+    },
+    {
+      "q": "The developer who built our AI pilot left the company. Where do we start?",
+      "a": "With the diagnostic: a read-only review of the code, configuration, logs and costs that documents how the pilot works today and what is missing, including an owner, a runbook and a way to switch it off."
+    },
+    {
+      "q": "Should we rebuild our AI pilot from scratch or fix the one we have?",
+      "a": "The diagnostic answers that for your case: its plan lists each fix with effort and estimated benefit, so you can compare fixing against starting over with numbers instead of opinions."
+    },
+    {
+      "q": "If parts of your kit end up in our deliverables, can we keep using them after the contract ends?",
+      "a": "Yes. You receive a perpetual, non-exclusive license to use the parts of the kit included in your deliverables."
+    },
+    {
+      "q": "What examples of your work can I review before hiring you?",
+      "a": "Three public case studies: an LLM app audit with recorded attacks and 3 runs (P3), an open-source AI Act Art. 50 kit (P8) and email-to-task triage with mandatory human approval (P16). They are portfolio projects, not client work."
+    },
+    {
+      "q": "Where are you based, and what time zone do you work in?",
+      "a": "In the Dominican Republic, on UTC-4."
+    },
+    {
+      "q": "Can the diagnostic report be written in Spanish for a team in Latin America or Spain?",
+      "a": "Yes. Spanish is my native language, and the report can be delivered in Spanish or in English."
+    },
+    {
+      "q": "Why do so many AI pilots never make it to production?",
+      "a": "Costs, unclear value and missing risk controls come up again and again. S&P Global reported that 42% of companies abandoned most of their AI initiatives in 2025, and Gartner forecasts over 40% of agentic AI projects canceled by the end of 2027."
+    },
+    {
+      "q": "Is it better to buy from a specialized AI vendor or build everything in-house?",
+      "a": "MIT NANDA found that buying from specialized vendors succeeds about twice as often as building internally, with the return mostly in back-office work. Your own case still depends on your team and data."
+    },
+    {
+      "q": "How do you judge answer quality during the AI pilot diagnostic?",
+      "a": "By reviewing a sample of real, anonymized conversations and sorting them into good, bad and doubtful, then naming the failure patterns behind the bad ones."
+    },
+    {
+      "q": "Does the diagnostic measure what our AI assistant really costs per conversation?",
+      "a": "Yes. The architecture and costs section measures cost per conversation and per month from your real invoices or logs, and names the biggest consumers."
+    },
+    {
+      "q": "What does the risk map in an AI pilot diagnostic look like?",
+      "a": "A table of concrete risks, for example the AI can send emails without review, each rated for likelihood and impact with a short comment."
+    },
+    {
+      "q": "Our model provider is retiring the model we use. Does maintenance help with the switch?",
+      "a": "Maintenance reruns the evaluation set and updates the guardrails when the model or prompt changes, so you see whether the new model passes the threshold before your users do."
+    },
+    {
+      "q": "What liability do you take on in an AI hardening contract?",
+      "a": "It is limited to the fees paid for the phase concerned, with no indirect damages. The contract is a template to review with your lawyer, not legal advice."
+    },
+    {
+      "q": "What is the difference between an evaluation set and guardrails in an LLM app?",
+      "a": "An evaluation set measures answer quality before you ship a change. Guardrails act at runtime, blocking unsafe input, leaks between users and unsafe output on every request. You need both."
+    }
   ],
   "/es/": [
-    {"q": "¿Cuánto cuesta diagnosticar un piloto de IA que funcionaba en la demo pero falla en producción?", "a": "US$750 a precio fijo. El diagnóstico dura una semana, en solo lectura, y cubre arquitectura, costos, calidad y riesgos."},
-    {"q": "¿Qué recibo con el diagnóstico de US$750 de mi piloto de IA?", "a": "Un informe escrito con puntuación de madurez por dimensión, mapa de riesgos y plan priorizado con esfuerzo y ahorro estimado. El informe es suyo aunque se quede ahí."},
-    {"q": "¿Cuánto cuesta endurecer un piloto de IA para producción después del diagnóstico?", "a": "El endurecimiento cuesta de US$3.000 a US$12.000, por fases con hitos y criterios de aceptación medibles. Cubre un conjunto de evaluación con umbral, aprobación humana antes de actuar, trazas de cada respuesta, topes de costo, barreras de seguridad y el aviso del art. 50 del AI Act para la UE."},
-    {"q": "¿Cuánto cuesta el mantenimiento mensual de un asistente de IA ya en producción y qué incluye?", "a": "De US$500 a US$1.500 al mes por una evaluación mensual, la revisión de costos y trazas, y el ajuste de las barreras cuando cambia el modelo o el prompt."},
-    {"q": "La factura de la API de IA se duplicó y nadie sabe qué función fue. ¿Puede arreglarlo?", "a": "El control de costos es una de las ocho dimensiones de producción que evalúo y construyo: el endurecimiento añade medición de costos y trazas con topes, para ver el costo por conversación y poner límites duros."},
-    {"q": "¿De quién es el código que construye para llevar nuestro piloto de IA a producción?", "a": "Lo que construyo para usted es suyo. El kit reutilizable que traigo, con middleware de aprobación humana, medición de costos y trazas, un ejecutor de evaluaciones y barreras de seguridad, sigue siendo mi herramienta."}
+    {
+      "q": "¿Cuánto cuesta diagnosticar un piloto de IA que funcionaba en la demo pero falla en producción?",
+      "a": "US$750 a precio fijo. El diagnóstico dura una semana, en solo lectura, y cubre arquitectura, costos, calidad y riesgos."
+    },
+    {
+      "q": "¿Qué recibo con el diagnóstico de US$750 de mi piloto de IA?",
+      "a": "Un informe escrito con puntuación de madurez por dimensión, mapa de riesgos y plan priorizado con esfuerzo y ahorro estimado. El informe es suyo aunque se quede ahí."
+    },
+    {
+      "q": "¿Cuánto cuesta endurecer un piloto de IA para producción después del diagnóstico?",
+      "a": "El endurecimiento cuesta de US$3.000 a US$12.000, por fases con hitos y criterios de aceptación medibles. Cubre un conjunto de evaluación con umbral, aprobación humana antes de actuar, trazas de cada respuesta, topes de costo, barreras de seguridad y el aviso del art. 50 del AI Act para la UE."
+    },
+    {
+      "q": "¿Cuánto cuesta el mantenimiento mensual de un asistente de IA ya en producción y qué incluye?",
+      "a": "De US$500 a US$1.500 al mes por una evaluación mensual, la revisión de costos y trazas, y el ajuste de las barreras cuando cambia el modelo o el prompt."
+    },
+    {
+      "q": "La factura de la API de IA se duplicó y nadie sabe qué función fue. ¿Puede arreglarlo?",
+      "a": "El control de costos es una de las ocho dimensiones de producción que evalúo y construyo: el endurecimiento añade medición de costos y trazas con topes, para ver el costo por conversación y poner límites duros."
+    },
+    {
+      "q": "¿De quién es el código que construye para llevar nuestro piloto de IA a producción?",
+      "a": "Lo que construyo para usted es suyo. El kit reutilizable que traigo, con middleware de aprobación humana, medición de costos y trazas, un ejecutor de evaluaciones y barreras de seguridad, sigue siendo mi herramienta."
+    },
+    {
+      "q": "¿Cuáles son las ocho dimensiones que se revisan para saber si un asistente de IA está listo para producción?",
+      "a": "Conjunto de evaluación, aprobación humana, trazabilidad, control de costos, barreras de seguridad, datos y permisos, aviso de IA del art. 50 del AI Act, y responsable con manual. El diagnóstico puntúa cada una con la evidencia encontrada."
+    },
+    {
+      "q": "¿Cómo se calcula la puntuación de madurez del diagnóstico de un piloto de IA?",
+      "a": "Cada dimensión recibe un nivel de 0 a 3: 0 no existe, 1 a mano o a medias, 2 existe y se mide, 3 automatizado y vigilado. Cada nivel cita la evidencia vista y el informe suma una puntuación de preparación sobre 100."
+    },
+    {
+      "q": "¿Hay una forma gratis de saber si mi asistente de IA está listo para producción antes de pagar nada?",
+      "a": "Sí, el autodiagnóstico de 8 preguntas de la página. Corre en su navegador, no envía nada y le da una puntuación, una ruta recomendada, un rango del proyecto y los huecos que conviene atacar primero."
+    },
+    {
+      "q": "¿La puntuación del autodiagnóstico en línea vale lo mismo que el diagnóstico pagado de US$750?",
+      "a": "No. El autodiagnóstico refleja sus propias 8 respuestas. El diagnóstico pagado lee su código, configuración, registros y costos, y cada puntuación se apoya en la evidencia encontrada ahí."
+    },
+    {
+      "q": "¿Qué secciones tiene el informe escrito del diagnóstico de un piloto de IA?",
+      "a": "Un resumen de una página con veredicto, la puntuación de madurez con evidencia, arquitectura y costos, la calidad en conversaciones reales, un mapa de riesgos, un plan priorizado y una sección con lo que no se revisó y por qué."
+    },
+    {
+      "q": "¿Cómo se calcula el ahorro estimado que aparece en el plan del diagnóstico de IA?",
+      "a": "Con sus propios datos, y la fórmula aparece junto a cada cifra. Si no hay datos suficientes, el informe dice «no estimable todavía» en lugar de inventar un número."
+    },
+    {
+      "q": "¿Qué veredicto puede dar el diagnóstico sobre si vale la pena rescatar mi piloto de IA?",
+      "a": "Uno de tres: rescatable con un proyecto acotado, rescatable con un proyecto amplio, o no compensa, siempre con las razones por escrito."
+    },
+    {
+      "q": "¿Cómo funciona un contrato por fases para endurecer un asistente de IA?",
+      "a": "Cada fase tiene precio fijo, entregables y criterios de aceptación medibles. La siguiente fase empieza solo cuando usted aprueba la anterior o cuando pasan 5 días hábiles sin objeciones por escrito."
+    },
+    {
+      "q": "¿Qué ejemplos hay de criterios de aceptación medibles al llevar una aplicación con LLM a producción?",
+      "a": "Que el conjunto de evaluación pase un umbral antes de desplegar, que ninguna herramienta con efectos se ejecute sin aprobación registrada, que cada respuesta tenga traza, que ningún usuario supere un costo diario en 14 días y que pase una suite OWASP LLM Top 10."
+    },
+    {
+      "q": "¿Cómo se pagan las fases de endurecimiento?",
+      "a": "Cada fase se paga 50 % al empezar y 50 % cuando se acepta según sus criterios."
+    },
+    {
+      "q": "¿Quién paga las facturas de OpenAI, Anthropic o la nube mientras endurece nuestro piloto de IA?",
+      "a": "Usted. Los costos de modelos e infraestructura los paga el cliente; los honorarios cubren solo el trabajo."
+    },
+    {
+      "q": "¿Podemos parar después de una fase de endurecimiento si no queremos seguir?",
+      "a": "Sí. Cualquiera de las partes puede parar después de cualquier fase, y lo hecho en la fase en curso se paga en proporción."
+    },
+    {
+      "q": "¿Qué pasa si pedimos algo que está fuera del alcance de la fase en curso?",
+      "a": "Se convierte en una solicitud de cambio por escrito con su propio precio y plazo, para que la fase acordada no crezca sin que nadie lo note."
+    },
+    {
+      "q": "¿Cómo pago el diagnóstico del piloto de IA y quién emite la factura?",
+      "a": "Con el pago seguro de Creem que está en la página. Creem es el comerciante registrado, así que se encarga de los impuestos y de la factura."
+    },
+    {
+      "q": "¿Qué diferencia hay entre las opciones de mantenimiento de IA de US$500 y de US$1.500 al mes?",
+      "a": "Las dos son planes mensuales con la evaluación, la revisión de costos y trazas y el ajuste de barreras; el Básico cuesta US$500 y el Plus US$1.500 al mes. Cuál encaja con su sistema conviene decidirlo en una llamada de 15 minutos."
+    },
+    {
+      "q": "¿Tengo que comprar el diagnóstico antes de contratar el endurecimiento de nuestro asistente de IA?",
+      "a": "Sí. El diagnóstico es la fase 0 y las fases de endurecimiento siguen el plan priorizado que sale de él."
+    },
+    {
+      "q": "¿El diagnóstico del piloto de IA es una certificación de nuestro sistema?",
+      "a": "No. Es una revisión técnica escrita con evidencia, mapa de riesgos y plan. No es una certificación ni un dictamen legal."
+    },
+    {
+      "q": "¿Nuestro asistente de IA dejará de equivocarse después del endurecimiento?",
+      "a": "Nadie puede prometer que un sistema de IA nunca falle. Lo que da el endurecimiento es medición: criterios de aceptación, un conjunto de evaluación que detecta retrocesos antes de desplegar y trazas para explicar cualquier respuesta."
+    },
+    {
+      "q": "¿Hará cambios directamente en nuestro entorno de producción durante el proyecto?",
+      "a": "Solo a través de su propio proceso de cambios. El acceso es de mínimo privilegio, con cuentas nominales y MFA, bajo un NDA mutuo."
+    },
+    {
+      "q": "¿Qué pasa con las copias de nuestros datos después de cada fase del proyecto de IA?",
+      "a": "Las copias de trabajo se borran 30 días después de cada fase."
+    },
+    {
+      "q": "¿Por qué mi chatbot de IA responde bien el lunes y mal el martes?",
+      "a": "Por lo general cambió algo, como el prompt, el modelo, los documentos o la recuperación, y nada lo midió. Un conjunto de evaluación fijo antes de cada cambio, más trazas por respuesta, muestra qué cambio causó la caída."
+    },
+    {
+      "q": "Legal no deja que el asistente de IA envíe nada sin que una persona lo revise. ¿Cómo pasamos de juguete a herramienta?",
+      "a": "Haciendo que esa revisión sea parte del sistema: las acciones con consecuencias esperan a que una persona las apruebe y cada aprobación queda en un registro de auditoría. Legal mantiene el control y el asistente hace trabajo real."
+    },
+    {
+      "q": "Un cliente preguntó por qué nuestra IA dijo algo y nadie supo explicarlo. ¿Qué falta?",
+      "a": "Trazabilidad. De cualquier respuesta debería poder ver qué documentos, qué versión del prompt y qué modelo la produjeron; el endurecimiento añade una traza a cada respuesta."
+    },
+    {
+      "q": "¿Cómo se pone un tope duro de gasto por usuario y por día en una aplicación con LLM?",
+      "a": "Midiendo el costo de cada llamada por usuario y conversación, y bloqueando las llamadas cuando un usuario o la aplicación llega a su límite diario. Luego el tope se comprueba como criterio de aceptación durante varios días."
+    },
+    {
+      "q": "¿Qué es la inyección de prompt y cómo protegen las barreras de seguridad a una aplicación de IA?",
+      "a": "La inyección de prompt es texto en un mensaje o documento que intenta anular las instrucciones de la aplicación. Las barreras revisan entradas y salidas, limitan lo que pueden hacer las herramientas y se prueban con ataques, lo que baja el riesgo sin eliminarlo."
+    },
+    {
+      "q": "¿Qué es el OWASP Top 10 para aplicaciones con LLM?",
+      "a": "Es una lista comunitaria de los principales riesgos de seguridad en aplicaciones hechas con modelos de lenguaje, como la inyección de prompt, la revelación de información sensible y la autonomía excesiva. El endurecimiento usa una suite de pruebas basada en ella como criterio de aceptación."
+    },
+    {
+      "q": "¿Por qué un agente de IA debe tener su propia cuenta de mínimo privilegio en vez de usar una clave de administrador?",
+      "a": "Para que solo llegue a los datos y sistemas que de verdad necesita. Si lo manipulan o se equivoca, el daño se limita a lo que esa cuenta puede tocar."
+    },
+    {
+      "q": "¿Qué le pide el artículo 50 del AI Act de la UE a un chatbot de atención al cliente?",
+      "a": "En general, que las personas sepan que hablan con una IA salvo que sea evidente. El endurecimiento añade un aviso antes del primer mensaje y un registro que puede mostrar. Esto no es asesoría legal."
+    },
+    {
+      "q": "¿El AI Act de la UE importa a mi empresa si no estamos en la Unión Europea?",
+      "a": "Puede importar si su sistema de IA se ofrece a personas en la UE o lo usan personas allí. Si le aplica o no es una pregunta para su abogado; esto no es asesoría legal."
+    },
+    {
+      "q": "¿Qué es un manual de operación de IA y por qué un asistente necesita un responsable con nombre?",
+      "a": "El manual dice qué hacer cuando el asistente falla y cómo apagarlo rápido. Un responsable con nombre asegura que alguien responda por él, para que no quede huérfano cuando la gente se va."
+    },
+    {
+      "q": "La persona que construyó nuestro piloto de IA se fue de la empresa. ¿Por dónde empezamos?",
+      "a": "Por el diagnóstico: una revisión en solo lectura del código, la configuración, los registros y los costos que documenta cómo funciona hoy el piloto y qué le falta, incluidos un responsable, un manual y una forma de apagarlo."
+    },
+    {
+      "q": "¿Conviene rehacer nuestro piloto de IA desde cero o arreglar el que tenemos?",
+      "a": "El diagnóstico lo responde para su caso: el plan lista cada arreglo con esfuerzo y beneficio estimado, así puede comparar arreglar contra empezar de nuevo con números y no con opiniones."
+    },
+    {
+      "q": "Si partes de su kit quedan en nuestros entregables, ¿podemos seguir usándolas cuando termine el contrato?",
+      "a": "Sí. Recibe una licencia perpetua y no exclusiva para usar las partes del kit incluidas en sus entregables."
+    },
+    {
+      "q": "¿Qué ejemplos de su trabajo puedo revisar antes de contratarlo?",
+      "a": "Tres casos públicos: una auditoría de una aplicación con LLM con ataques grabados y 3 corridas (P3), un kit de código abierto para el art. 50 del AI Act (P8) y un triaje de correo a tareas con aprobación humana obligatoria (P16). Son proyectos de portafolio, no trabajos de clientes."
+    },
+    {
+      "q": "¿Desde dónde trabaja y en qué zona horaria?",
+      "a": "Desde República Dominicana, en UTC-4."
+    },
+    {
+      "q": "¿El informe del diagnóstico puede entregarse en español para un equipo de Latinoamérica o España?",
+      "a": "Sí. El español es mi lengua materna y el informe puede entregarse en español o en inglés."
+    },
+    {
+      "q": "¿Por qué tantos pilotos de IA nunca llegan a producción?",
+      "a": "Los costos, el valor poco claro y la falta de controles de riesgo aparecen una y otra vez. S&P Global informó que el 42 % de las empresas abandonó la mayoría de sus iniciativas de IA en 2025, y Gartner prevé que más del 40 % de los proyectos agénticos se cancelen antes de que acabe 2027."
+    },
+    {
+      "q": "¿Es mejor contratar a un proveedor especializado en IA o construir todo dentro de la empresa?",
+      "a": "MIT NANDA encontró que comprar a proveedores especializados sale bien unas dos veces más que construir internamente, con el retorno sobre todo en trabajo administrativo. Su caso igual depende de su equipo y sus datos."
+    },
+    {
+      "q": "¿Cómo se juzga la calidad de las respuestas durante el diagnóstico del piloto de IA?",
+      "a": "Revisando una muestra de conversaciones reales anonimizadas, clasificándolas en buenas, malas y dudosas, y nombrando los patrones de fallo detrás de las malas."
+    },
+    {
+      "q": "¿El diagnóstico mide cuánto cuesta de verdad cada conversación con nuestro asistente de IA?",
+      "a": "Sí. La sección de arquitectura y costos mide el costo por conversación y por mes con sus facturas o registros reales, y señala los mayores consumos."
+    },
+    {
+      "q": "¿Cómo es el mapa de riesgos del diagnóstico de un piloto de IA?",
+      "a": "Una tabla de riesgos concretos, por ejemplo que la IA pueda enviar correos sin revisión, cada uno con probabilidad, impacto y un comentario breve."
+    },
+    {
+      "q": "Nuestro proveedor va a retirar el modelo que usamos. ¿El mantenimiento ayuda con el cambio?",
+      "a": "El mantenimiento vuelve a correr el conjunto de evaluación y ajusta las barreras cuando cambia el modelo o el prompt, así ve si el nuevo modelo pasa el umbral antes que sus usuarios."
+    },
+    {
+      "q": "¿Qué responsabilidad asume en un contrato de endurecimiento de IA?",
+      "a": "Se limita a lo pagado por la fase afectada, sin daños indirectos. El contrato es una plantilla para revisar con su abogado, no asesoría legal."
+    },
+    {
+      "q": "¿Qué diferencia hay entre un conjunto de evaluación y las barreras de seguridad en una aplicación con LLM?",
+      "a": "El conjunto de evaluación mide la calidad de las respuestas antes de publicar un cambio. Las barreras actúan en cada petición y bloquean entradas peligrosas, fugas entre usuarios y salidas inseguras. Hacen falta las dos."
+    }
   ]
 }
