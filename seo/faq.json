@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does it cost to diagnose an AI pilot that worked in the demo but fails in production?", "a": "US$750 at a fixed price. The diagnostic takes one week, read-only, and covers architecture, costs, quality and risks."},
+    {"q": "What do I get from the US$750 AI pilot diagnostic?", "a": "A written report with a maturity score per dimension, a risk map and a prioritized plan with effort and estimated savings. The report is yours to keep, even if you stop there."},
+    {"q": "How much does it cost to harden an AI pilot for production after the diagnostic?", "a": "Hardening runs US$3,000 to US$12,000, in phases with milestones and measurable acceptance criteria. It covers an evaluation set with a pass threshold, human approval before actions, traces for every answer, cost caps, guardrails and an AI Act Art. 50 notice for the EU."},
+    {"q": "How much is monthly maintenance for an AI assistant already in production, and what does it include?", "a": "US$500 to US$1,500 per month for a monthly evaluation run, a cost and trace review, and guardrail updates when the model or prompt changes."},
+    {"q": "Our AI API bill doubled and nobody knows which feature caused it. Can you fix that?", "a": "Cost control is one of the eight production dimensions I assess and build in: hardening adds cost and trace tracking with caps, so you can see the cost per conversation and set hard limits."},
+    {"q": "Who owns the code you build to take our AI pilot to production?", "a": "What I build for you is yours. The reusable kit I bring, with human-approval middleware, cost and trace tracking, an evaluation runner and guardrails, stays my tool."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta diagnosticar un piloto de IA que funcionaba en la demo pero falla en producción?", "a": "US$750 a precio fijo. El diagnóstico dura una semana, en solo lectura, y cubre arquitectura, costos, calidad y riesgos."},
+    {"q": "¿Qué recibo con el diagnóstico de US$750 de mi piloto de IA?", "a": "Un informe escrito con puntuación de madurez por dimensión, mapa de riesgos y plan priorizado con esfuerzo y ahorro estimado. El informe es suyo aunque se quede ahí."},
+    {"q": "¿Cuánto cuesta endurecer un piloto de IA para producción después del diagnóstico?", "a": "El endurecimiento cuesta de US$3.000 a US$12.000, por fases con hitos y criterios de aceptación medibles. Cubre un conjunto de evaluación con umbral, aprobación humana antes de actuar, trazas de cada respuesta, topes de costo, barreras de seguridad y el aviso del art. 50 del AI Act para la UE."},
+    {"q": "¿Cuánto cuesta el mantenimiento mensual de un asistente de IA ya en producción y qué incluye?", "a": "De US$500 a US$1.500 al mes por una evaluación mensual, la revisión de costos y trazas, y el ajuste de las barreras cuando cambia el modelo o el prompt."},
+    {"q": "La factura de la API de IA se duplicó y nadie sabe qué función fue. ¿Puede arreglarlo?", "a": "El control de costos es una de las ocho dimensiones de producción que evalúo y construyo: el endurecimiento añade medición de costos y trazas con topes, para ver el costo por conversación y poner límites duros."},
+    {"q": "¿De quién es el código que construye para llevar nuestro piloto de IA a producción?", "a": "Lo que construyo para usted es suyo. El kit reutilizable que traigo, con middleware de aprobación humana, medición de costos y trazas, un ejecutor de evaluaciones y barreras de seguridad, sigue siendo mi herramienta."}
+  ]
+}
